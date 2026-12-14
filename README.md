@@ -6,7 +6,6 @@ This repository contains a Python program that rates a password as Weak, Medium 
 
 In this setup, the program runs on your own computer and needs no internet connection. The password is typed in hidden using `getpass`, and it is never printed or saved. This approach is useful for learning, testing and quick password checks.
 
-This is Task 1 of the VirtualWorks Cyber Security internship.
 
 ## ⚙️ Prerequisites
 
@@ -17,13 +16,13 @@ You need a computer with Python 3 installed. You can also use Google Colab if yo
 Clone the GitHub repository.
 
 ```
-git clone https://github.com/YOUR-USERNAME/password-strength-checker.git
+git clone https://github.com/Afrin210107/password-strength-checker-.git
 ```
 
 Move into the project directory.
 
 ```
-cd password-strength-checker
+cd password-strength-checker-
 ```
 
 ## ▶️ Step 2: Run the Program
